@@ -4,8 +4,7 @@
 * ![icon](https://wow.zamimg.com/images/wow/icons/small/inv_weapon_rifle_07.jpg) [Deadly Blunderbuss](https://www.wowhead.com/classic/item=4369)  
 * Pages 1–12 ![icon](https://wow.zamimg.com/images/wow/icons/small/inv_misc_note_01.jpg) [Shredder Operating Manual Pages](https://www.wowhead.com/classic/search?q=Shredder+Operating+Manual)  
 * ![icon](https://wow.zamimg.com/images/wow/icons/small/inv_potion_78.jpg) [Strong Troll’s Blood Potion](https://www.wowhead.com/classic/item=3388)  
-* ![icon](https://wow.zamimg.com/images/wow/icons/small/inv_misc_food_70.jpg) [Turtle Meat](https://www.wowhead.com/classic/item=3712), 
-  ![icon](https://wow.zamimg.com/images/wow/icons/small/inv_misc_food_wheat_02.jpg) [Soothing Spices](https://www.wowhead.com/classic/item=3713)  
+* ![icon](https://wow.zamimg.com/images/wow/icons/small/inv_misc_food_70.jpg) [Turtle Meat](https://www.wowhead.com/classic/item=3712) 
 * ![icon](https://wow.zamimg.com/images/wow/icons/small/inv_gizmo_01.jpg) [Advanced Target Dummy](https://www.wowhead.com/classic/item=4392)  
 * ![icon](https://wow.zamimg.com/images/wow/icons/small/inv_misc_monsterfang_01.jpg) [Gorilla Fang](https://www.wowhead.com/classic/item=2799)  
 * ![icon](https://wow.zamimg.com/images/wow/icons/small/inv_misc_fish_06.jpg) [Bloodbelly Fish](https://www.wowhead.com/classic/item=13546)  
@@ -26,28 +25,18 @@
 
 * ![icon](https://wow.zamimg.com/images/wow/icons/small/inv_drink_milk_02.jpg) [Wastewander Water Pouch](https://www.wowhead.com/classic/item=8483) 
 
-* ![icon](https://wow.zamimg.com/images/wow/icons/small/inv_fabric_silk_02.jpg) [Silk Cloth](https://www.wowhead.com/classic/item=4306) 
-
 * ![icon](https://wow.zamimg.com/images/wow/icons/small/inv_potion_43.jpg) [Elixir of Fortitude](https://www.wowhead.com/classic/item=3825) 
 * ![icon](https://wow.zamimg.com/images/wow/icons/small/inv_feather_04.jpg) [Long Elegant Feather](https://www.wowhead.com/classic/item=4589)
 
-* ![icon](https://wow.zamimg.com/images/wow/icons/small/inv_misc_organ_05.jpg) [Blasted Boar Lung](https://www.wowhead.com/classic/item=8392),  
-  ![icon](https://wow.zamimg.com/images/wow/icons/small/inv_misc_monsterscales_17.jpg) [Scorpok Pincer](https://www.wowhead.com/classic/item=8393),  
-  ![icon](https://wow.zamimg.com/images/wow/icons/small/inv_misc_organ_06.jpg) [Basilisk Brain](https://www.wowhead.com/classic/item=8391)
+* ![icon](https://wow.zamimg.com/images/wow/icons/small/inv_misc_organ_05.jpg) [Blasted Boar Lung](https://www.wowhead.com/classic/item=8392)   
 
-* ![icon](https://wow.zamimg.com/images/wow/icons/small/inv_misc_monsterscales_17.jpg) [Scorpok Pincer](https://www.wowhead.com/classic/item=8393),  
-  ![icon](https://www.wow.zamimg.com/images/wow/icons/small/inv_misc_organ_07.jpg) [Vulture Gizzard](https://www.wowhead.com/classic/item=8396),  
-  ![icon](https://www.wow.zamimg.com/images/wow/icons/small/inv_misc_organ_05.jpg) [Blasted Boar Lung](https://www.wowhead.com/classic/item=8392)
+* ![icon](https://wow.zamimg.com/images/wow/icons/small/inv_misc_monsterscales_17.jpg) [Scorpok Pincer](https://www.wowhead.com/classic/item=8393)  
 
-* ![icon](https://wow.zamimg.com/images/wow/icons/small/inv_misc_organ_08.jpg) [Snickerfang Jowl](https://www.wowhead.com/classic/item=8394),  
-  ![icon](https://www.wow.zamimg.com/images/wow/icons/small/inv_misc_organ_05.jpg) [Blasted Boar Lung](https://www.wowhead.com/classic/item=8392),  
-  ![icon](https://www.wow.zamimg.com/images/wow/icons/small/inv_misc_monsterscales_17.jpg) [Scorpok Pincer](https://www.wowhead.com/classic/item=8393)
+* ![icon](https://wow.zamimg.com/images/wow/icons/small/inv_misc_organ_08.jpg) [Snickerfang Jowl](https://www.wowhead.com/classic/item=8394)  
 
-* ![icon](https://wow.zamimg.com/images/wow/icons/small/inv_misc_organ_07.jpg) [Vulture Gizzard](https://www.wowhead.com/classic/item=8396),  
-  ![icon](https://wow.zamimg.com/images/wow/icons/small/inv_misc_organ_08.jpg) [Snickerfang Jowl](https://www.wowhead.com/classic/item=8394)
+* ![icon](https://wow.zamimg.com/images/wow/icons/small/inv_misc_organ_07.jpg) [Vulture Gizzard](https://www.wowhead.com/classic/item=8396) 
 
-* ![icon](https://wow.zamimg.com/images/wow/icons/small/inv_misc_organ_06.jpg) [Basilisk Brain](https://www.wowhead.com/classic/item=8391),  
-  ![icon](https://wow.zamimg.com/images/wow/icons/small/inv_misc_organ_07.jpg) [Vulture Gizzard](https://www.wowhead.com/classic/item=8396)
+* ![icon](https://wow.zamimg.com/images/wow/icons/small/inv_misc_organ_06.jpg) [Basilisk Brain](https://www.wowhead.com/classic/item=8391) 
 
 * ![icon](https://wow.zamimg.com/images/wow/icons/small/inv_misc_dirt_01.jpg) [Un’Goro Soil](https://www.wowhead.com/classic/item=11018)
 
@@ -58,7 +47,6 @@
   ![icon](https://wow.zamimg.com/images/wow/icons/small/inv_misc_gem_topaz_02.jpg) [Yellow Power Crystal](https://www.wowhead.com/classic/item=11188), 
   ![icon](https://wow.zamimg.com/images/wow/icons/small/inv_misc_gem_ruby_02.jpg) [Red Power Crystal](https://www.wowhead.com/classic/item=11186)
 
-* ![icon](https://wow.zamimg.com/images/wow/icons/small/inv_misc_dirt_01.jpg) [Un’Goro Soil](https://www.wowhead.com/classic/item=11018)
 * ![icon](https://wow.zamimg.com/images/wow/icons/small/inv_misc_herb_16.jpg) [Gromsblood](https://www.wowhead.com/classic/item=8846)
 
 * ![icon](https://wow.zamimg.com/images/wow/icons/small/inv_misc_gem_ruby_01.jpg) [Star Ruby](https://www.wowhead.com/classic/item=7910),  
@@ -72,8 +60,6 @@
 * ![icon](https://wow.zamimg.com/images/wow/icons/small/inv_enchant_essencemagic_small.jpg) [Lesser Nether Essence](https://www.wowhead.com/classic/item=11174)
 
 * ![icon](https://wow.zamimg.com/images/wow/icons/small/inv_fabric_moonrag_01.jpg) [Mooncloth](https://www.wowhead.com/classic/item=14342)
-
-* ![icon](https://wow.zamimg.com/images/wow/icons/small/inv_fabric_purplefire_01.jpg) [Runecloth](https://www.wowhead.com/classic/item=14047)
 
 * ![icon](https://wow.zamimg.com/images/wow/icons/small/inv_misc_food_64.jpg) [Smoked Desert Dumplings](https://www.wowhead.com/classic/item=20452)
 
