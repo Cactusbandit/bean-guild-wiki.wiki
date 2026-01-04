@@ -3,3 +3,5 @@
 - [[General Quests]]
 - [[Class-Specific]]
 - [[Profession Quests]]
+- [[Pre-quests for Launch]]
+- [[TBC 60-70]]
